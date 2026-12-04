@@ -194,10 +194,16 @@
     }
 
     .letter h2 {
-      margin: 0 0 24px;
+      margin: 0 0 18px;
       color: #514637;
       font-size: 1.45rem;
       font-weight: normal;
+    }
+
+    .music-player {
+      display: block;
+      width: min(100%, 360px);
+      margin: 0 auto 28px;
     }
 
     .letter p {
@@ -334,6 +340,12 @@
 
     <article class="letter" id="letter">
       <h2>Hi, Syalwaa!</h2>
+
+      <audio class="music-player" controls loop preload="metadata"
+             aria-label="Putar musik untuk surat">
+        <source src="blue.mp3" type="audio/mpeg">
+        Browser lo belum mendukung audio.
+      </audio>
 
       <p>
         Selamat datang di project kecil aku. Ini aku bikin waktu gabut doang
